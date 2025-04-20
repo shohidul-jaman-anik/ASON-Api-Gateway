@@ -1,11 +1,12 @@
 import express from 'express';
+import browserUseRoutes from  '../modules/browser-use/browserUse.route';
 
 const router = express.Router();
 
 const moduleRoutes = [
   {
-    path: '',
-    routes: ""
+    path: '/',
+    routes: browserUseRoutes
   }
 ];
 

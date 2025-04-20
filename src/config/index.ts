@@ -5,20 +5,28 @@ import { z } from 'zod';
 dotenv.config({ path: path.join(process.cwd(), '.env') });
 
 const envVarsZodSchema = z.object({
-    NODE_ENV: z.string(),
-    PORT: z
-        .string()
-        .default('3030')
-        .refine((val) => Number(val)),
-    JWT_SECRET: z.string()
+  NODE_ENV: z.string(),
+  PORT: z
+    .string()
+    .default('3030')
+    .refine((val) => Number(val)),
+  JWT_SECRET: z.string(),
+  REDIS_URL: z.string().url({ message: 'REDIS_URL must be a valid URL' }),
+  AI_AGENT_SERVICE_URL: z.string().url({ message: 'AUTH_SERVICE_URL must be a valid URL' }),
+  CORE_SERVICE_URL: z.string().url({ message: 'CORE_SERVICE_URL must be a valid URL' })
 });
 
 const envVars = envVarsZodSchema.parse(process.env);
 
 export default {
-    env: envVars.NODE_ENV,
-    port: envVars.PORT,
-    jwt: {
-        secret: envVars.JWT_SECRET
-    }
+  env: envVars.NODE_ENV,
+  port: envVars.PORT,
+  jwt: {
+    secret: envVars.JWT_SECRET
+  },
+  redis: {
+    url: envVars.REDIS_URL
+  },
+  aiAgentServiceUrl: envVars.AI_AGENT_SERVICE_URL,
+  coreServiceUrl: envVars.CORE_SERVICE_URL,
 };
