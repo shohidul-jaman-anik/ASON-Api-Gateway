@@ -1,18 +1,61 @@
-import config from "../../../config";
-import { HttpService } from "../../../shared/axios";
+// import config from "../../../config";
+import { IGenericResponse } from '../../../interfaces/common';
+import { CoreService as HttpService } from '../../../shared/axios';
 
-const GroqAiGetResponse = async (req: any): Promise<any> => {
-  const http = HttpService(config.coreServiceUrl);
+const GroqAiGetResponseService = async (req: any): Promise<any> => {
+  const result: IGenericResponse = await HttpService.post('/groq/get-response', req.body);
 
-  const result = await http.post('/get-response', req.body, {
-    headers: {
-      Authorization: req.headers.authorization,
-    },
-  });
+  return result;
+};
+const GroqAiGetResponseAnonymousService = async (req: any): Promise<any> => {
+  const result: IGenericResponse = await HttpService.post(
+    '/groq/get-response-anonymously',
+    req.body,
+    {
+      headers: {
+        Authorization: req.headers.authorization
+      }
+    }
+  );
+
+  return result;
+};
+const getAiResponsesByUserIdService = async (req: any): Promise<any> => {
+  const { userId } = req.params;
+  const result: IGenericResponse = await HttpService.get(`/groq/get-response-from-db/${userId}`);
+
+  return result;
+};
+const getAiResponsesBySession = async (req: any): Promise<any> => {
+  const { sessionId } = req.params;
+  const result: IGenericResponse = await HttpService.get(
+    `/groq/get-response-by-sessionid/${sessionId}`
+  );
+
+  return result;
+};
+const deleteOneLlamaAiSession = async (req: any): Promise<any> => {
+  const { objectId } = req.params;
+  const result: IGenericResponse = await HttpService.delete(
+    `/groq/delete-single-response/${objectId}`
+  );
+
+  return result;
+};
+const deleteAllAiSessionsService = async (req: any): Promise<any> => {
+  const { userId } = req.params;
+  const result: IGenericResponse = await HttpService.delete(
+    `/groq/delete-all-response-from-db/${userId}`
+  );
 
   return result;
 };
 
 export const LlamaAiService = {
-  GroqAiGetResponse
+  GroqAiGetResponseService,
+  GroqAiGetResponseAnonymousService,
+  getAiResponsesByUserIdService,
+  getAiResponsesBySession,
+  deleteOneLlamaAiSession,
+  deleteAllAiSessionsService
 };

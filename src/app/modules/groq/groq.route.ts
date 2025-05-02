@@ -2,25 +2,26 @@ import express from 'express';
 import { LlamaAiController } from './groq.controller';
 const router = express.Router();
 
-router.post('/',LlamaAiController.GroqAiGetResponse);
-// router
-//   .route('/get-response-anonymously')
-//   .post(LlamaAiController.GroqAiGetResponseAnonymously);
+router.post('/get-response',LlamaAiController.GroqAiGetResponse);
 
-// router
-//   .route('/get-response-from-db/:userId')
-//   .get(LlamaAiController.LlamaAiGetResponseFromDbByUserId);
+router
+  .route('/get-response-anonymously')
+  .post(LlamaAiController.GroqAiGetResponseAnonymously);
 
-// router
-//   .route('/get-response-by-sessionid/:sessionId')
-//   .get(LlamaAiController.LlamaAiGetResponseFromDbBySessionId);
+router
+  .route('/get-response-from-db/:userId')
+  .get(LlamaAiController.LlamaAiGetResponseFromDbByUserId);
 
-// router
-//   .route('/delete-single-response/:objectId')
-//   .delete(LlamaAiController.deleteOneAiSession);
+router
+  .route('/get-response-by-sessionid/:sessionId')
+  .get(LlamaAiController.LlamaAiGetResponseFromDbBySessionId);
 
-// router
-//   .route('/delete-all-response-from-db/:userId')
-//   .delete(LlamaAiController.deleteAllAiSessions);
+router
+  .route('/delete-single-response/:objectId')
+  .delete(LlamaAiController.deleteOneAiSession);
+
+router
+  .route('/delete-all-response-from-db/:userId')
+  .delete(LlamaAiController.deleteAllAiSessions);
 
 export const llamaAiRoutes = router;
