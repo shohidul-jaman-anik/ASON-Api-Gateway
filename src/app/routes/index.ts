@@ -2,6 +2,7 @@ import express from 'express';
 import { geminiAiRoutes } from '../modules/gemini/gemini.route';
 import { llamaAiRoutes } from '../modules/groq/groq.route';
 import { deepseekAiRoutes } from '../modules/deepseek/deepseek.route';
+import { llama4AiRoutes } from '../modules/Llama4/llama4.route';
 // import browserUseRoutes from  '../modules/browser-use/browserUse.route';
 
 const router = express.Router();
@@ -18,6 +19,10 @@ const moduleRoutes = [
   {
     path: '/deepseek',
     routes: deepseekAiRoutes,
+  },
+  {
+    path: '/llama4',
+    routes: llama4AiRoutes,
   },
 ];
 
