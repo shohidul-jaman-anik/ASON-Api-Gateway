@@ -1,8 +1,9 @@
 import express from 'express';
+import { deepseekAiRoutes } from '../modules/deepseek/deepseek.route';
 import { geminiAiRoutes } from '../modules/gemini/gemini.route';
 import { llamaAiRoutes } from '../modules/groq/groq.route';
-import { deepseekAiRoutes } from '../modules/deepseek/deepseek.route';
 import { llama4AiRoutes } from '../modules/Llama4/llama4.route';
+import { openAIAiRoutes } from '../modules/openAi/openAi.route';
 // import browserUseRoutes from  '../modules/browser-use/browserUse.route';
 
 const router = express.Router();
@@ -18,12 +19,16 @@ const moduleRoutes = [
   },
   {
     path: '/deepseek',
-    routes: deepseekAiRoutes,
+    routes: deepseekAiRoutes
   },
   {
     path: '/llama4',
-    routes: llama4AiRoutes,
+    routes: llama4AiRoutes
   },
+  {
+    path: '/openai',
+    routes: openAIAiRoutes
+  }
 ];
 
 moduleRoutes.forEach((route) => {
