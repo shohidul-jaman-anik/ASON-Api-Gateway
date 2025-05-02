@@ -1,4 +1,5 @@
 import express from 'express';
+import { geminiAiRoutes } from '../modules/gemini/gemini.route';
 import { llamaAiRoutes } from '../modules/groq/groq.route';
 // import browserUseRoutes from  '../modules/browser-use/browserUse.route';
 
@@ -8,11 +9,11 @@ const moduleRoutes = [
   {
     path: '/groq',
     routes: llamaAiRoutes
+  },
+  {
+    path: '/gemini',
+    routes: geminiAiRoutes
   }
-  // {
-  //   path: '/groq',
-  //   routes: llamaAiRoutes
-  // }
 ];
 
 moduleRoutes.forEach((route) => {
