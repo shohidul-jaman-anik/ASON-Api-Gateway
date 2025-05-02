@@ -1,13 +1,18 @@
 import express from 'express';
-import browserUseRoutes from  '../modules/browser-use/browserUse.route';
+import { llamaAiRoutes } from '../modules/groq/groq.route';
+// import browserUseRoutes from  '../modules/browser-use/browserUse.route';
 
 const router = express.Router();
 
 const moduleRoutes = [
   {
-    path: '/',
-    routes: browserUseRoutes
+    path: '/groq',
+    routes: llamaAiRoutes
   }
+  // {
+  //   path: '/groq',
+  //   routes: llamaAiRoutes
+  // }
 ];
 
 moduleRoutes.forEach((route) => {
