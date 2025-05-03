@@ -9,6 +9,7 @@ import { notificationRoutes } from '../modules/notification/notification.route';
 import { openAIAiRoutes } from '../modules/openAi/openAi.route';
 import { qwenAiRoutes } from '../modules/qwen/qwen.route';
 import { supportRoutes } from '../modules/support/support.route';
+import { authRoutes } from '../modules/auth/auth.route';
 // import browserUseRoutes from  '../modules/browser-use/browserUse.route';
 
 const router = express.Router();
@@ -17,6 +18,10 @@ const moduleRoutes = [
   {
     path: '/admin',
     routes: adminRoutes
+  },
+  {
+    path: '/auth',
+    routes: authRoutes,
   },
   {
     path: '/notification',

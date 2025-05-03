@@ -1,8 +1,12 @@
 import express from 'express';
+import validateRequest from '../../middlewares/validateRequest';
 import { SupportController } from './support.controller';
+import { supportValidationSchema } from './support.validation';
 const router = express.Router();
 
-router.route('/req-support/:id').post(SupportController.reqForSupport);
+router
+  .route('/req-support/:id')
+  .post(validateRequest(supportValidationSchema), SupportController.reqForSupport);
 
 router.route('/:id').get(SupportController.getSupportById);
 router.route('/update-support-req/:id').patch(SupportController.updateSupportReq);
