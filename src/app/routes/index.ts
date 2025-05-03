@@ -1,4 +1,5 @@
 import express from 'express';
+import { adminRoutes } from '../modules/admin/admin.route';
 import { aiModelEndpointRoutes } from '../modules/aiModelServices/aiEndpoint.route';
 import { deepseekAiRoutes } from '../modules/deepseek/deepseek.route';
 import { geminiAiRoutes } from '../modules/gemini/gemini.route';
@@ -10,6 +11,10 @@ import { openAIAiRoutes } from '../modules/openAi/openAi.route';
 const router = express.Router();
 
 const moduleRoutes = [
+  {
+    path: '/admin',
+    route: adminRoutes
+  },
   {
     path: '/groq',
     routes: llamaAiRoutes
