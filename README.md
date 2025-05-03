@@ -4,6 +4,23 @@
 
 Visit our website for more information: [ASON AI Website](https://www.asonai.com/)
 
+
+## 🚪 About the API Gateway
+
+The **ASON API Gateway** acts as the single entry point for all client requests to the ASON AI ecosystem. It is responsible for:
+
+- **Routing** requests to the correct internal microservices
+- **Proxying** client requests securely with proper authorization headers
+- **Aggregating** responses from multiple services when needed
+- **Caching** responses via Redis for performance optimization
+- **Handling Errors** uniformly and consistently across services
+- **Centralizing Logging & Monitoring** using Elasticsearch, Kibana, and Grafana
+
+The API Gateway is implemented in **TypeScript** with **Express.js** and follows a modular, scalable structure.
+
+---
+
+
 ## 🔥 Features
 
 - 🎤 AI-Powered Audio Generation
