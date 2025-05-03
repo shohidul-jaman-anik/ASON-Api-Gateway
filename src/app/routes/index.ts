@@ -1,4 +1,5 @@
 import express from 'express';
+import { aiModelEndpointRoutes } from '../modules/aiModelServices/aiEndpoint.route';
 import { deepseekAiRoutes } from '../modules/deepseek/deepseek.route';
 import { geminiAiRoutes } from '../modules/gemini/gemini.route';
 import { llamaAiRoutes } from '../modules/groq/groq.route';
@@ -28,6 +29,10 @@ const moduleRoutes = [
   {
     path: '/openai',
     routes: openAIAiRoutes
+  },
+  {
+    path: '/api-endpoint',
+    routes: aiModelEndpointRoutes
   }
 ];
 
