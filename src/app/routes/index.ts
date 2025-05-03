@@ -5,6 +5,7 @@ import { deepseekAiRoutes } from '../modules/deepseek/deepseek.route';
 import { geminiAiRoutes } from '../modules/gemini/gemini.route';
 import { llamaAiRoutes } from '../modules/groq/groq.route';
 import { llama4AiRoutes } from '../modules/Llama4/llama4.route';
+import { notificationRoutes } from '../modules/notification/notification.route';
 import { openAIAiRoutes } from '../modules/openAi/openAi.route';
 import { qwenAiRoutes } from '../modules/qwen/qwen.route';
 // import browserUseRoutes from  '../modules/browser-use/browserUse.route';
@@ -15,6 +16,10 @@ const moduleRoutes = [
   {
     path: '/admin',
     routes: adminRoutes
+  },
+  {
+    path: '/notification',
+    routes: notificationRoutes
   },
   {
     path: '/groq',
