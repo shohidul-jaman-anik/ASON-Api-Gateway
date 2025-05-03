@@ -8,6 +8,7 @@ import { llama4AiRoutes } from '../modules/Llama4/llama4.route';
 import { notificationRoutes } from '../modules/notification/notification.route';
 import { openAIAiRoutes } from '../modules/openAi/openAi.route';
 import { qwenAiRoutes } from '../modules/qwen/qwen.route';
+import { supportRoutes } from '../modules/support/support.route';
 // import browserUseRoutes from  '../modules/browser-use/browserUse.route';
 
 const router = express.Router();
@@ -20,6 +21,10 @@ const moduleRoutes = [
   {
     path: '/notification',
     routes: notificationRoutes
+  },
+  {
+    path: '/support',
+    routes: supportRoutes,
   },
   {
     path: '/groq',
