@@ -21,6 +21,37 @@ The API Gateway is implemented in **TypeScript** with **Express.js** and follows
 ---
 
 
+🌟 **Key Features**
+
+### 💬 **Prompt-Based AI**
+
+- **Conversational AI:** Engage in dynamic, context-aware conversations with AI that remembers previous interactions.
+- **Custom AI Agents:** Design and deploy AI agents tailored for specific roles like customer support, content creation, and data analysis.
+- **AI Content Generation:** Generate blog posts, articles, and social media content from simple prompts.
+- **Integrated AI Agents:**
+  - **Browser-Use Agent:** Automate web browsing tasks, fetch data from websites, and interact with web-based content seamlessly.
+  - **Composio Agent:** Manage complex workflows, automate tasks, and integrate with third-party systems through a customizable orchestration process.
+
+### 🎧 **Audio Generation**
+
+- **Text-to-Speech (TTS):** Transform text into natural, human-like speech with cutting-edge AI models.
+- **Music Composition:** Create custom music tracks tailored to your preferences and needs.
+- **Audio Enhancement:** Utilize AI to enhance the quality of existing audio, removing noise and improving clarity.
+
+
+### 📈 **Analytics & Insights**
+
+- **Usage Analytics:** Track and analyze how AI models are being utilized and assess their performance.
+- **User Behavior Analysis:** Gain insights into user interactions with AI to enhance user experiences.
+- **Real-Time Monitoring:** Keep an eye on AI operations in real-time for quick troubleshooting and optimization.
+
+### 🔒 **Security & Compliance**
+
+- **Data Encryption:** Secure all data handled by the platform with encryption both at rest and in transit.
+- **Compliance Management:** Ensure AI operations adhere to relevant regulations with built-in compliance tools.
+
+
+
 ## 🔥 Features
 
 - 🎤 AI-Powered Audio Generation
@@ -62,31 +93,15 @@ The API Gateway is implemented in **TypeScript** with **Express.js** and follows
 - **Docker + Docker Compose** — Containerized Microservices for API Gateway
 
 
-🌟 **Key Features**
-
-### 💬 **Prompt-Based AI**
-
-- **Conversational AI:** Engage in dynamic, context-aware conversations with AI that remembers previous interactions.
-- **Custom AI Agents:** Design and deploy AI agents tailored for specific roles like customer support, content creation, and data analysis.
-- **AI Content Generation:** Generate blog posts, articles, and social media content from simple prompts.
-- **Integrated AI Agents:**
-  - **Browser-Use Agent:** Automate web browsing tasks, fetch data from websites, and interact with web-based content seamlessly.
-  - **Composio Agent:** Manage complex workflows, automate tasks, and integrate with third-party systems through a customizable orchestration process.
-
-### 🎧 **Audio Generation**
-
-- **Text-to-Speech (TTS):** Transform text into natural, human-like speech with cutting-edge AI models.
-- **Music Composition:** Create custom music tracks tailored to your preferences and needs.
-- **Audio Enhancement:** Utilize AI to enhance the quality of existing audio, removing noise and improving clarity.
 
 
-### 📈 **Analytics & Insights**
+## 📚 Developer Documentation
 
-- **Usage Analytics:** Track and analyze how AI models are being utilized and assess their performance.
-- **User Behavior Analysis:** Gain insights into user interactions with AI to enhance user experiences.
-- **Real-Time Monitoring:** Keep an eye on AI operations in real-time for quick troubleshooting and optimization.
+Explore our full documentation for comprehensive setup guides, API references, and integration tutorials across all services.
 
-### 🔒 **Security & Compliance**
 
-- **Data Encryption:** Secure all data handled by the platform with encryption both at rest and in transit.
-- **Compliance Management:** Ensure AI operations adhere to relevant regulations with built-in compliance tools.
+| Service           | API Documentation                                                               | GitHub Repository                                               |
+|-------------------|----------------------------------------------------------------------------------|------------------------------------------------------------------|
+| Core Service      | [View on Postman →](https://documenter.getpostman.com/view/22819233/2sB2qak2mM) | [GitHub →](https://github.com/shohidul-jaman-anik/ASON-Backend-Core-Service) |
+| AI-Agent Service  | [View on Postman →](https://documenter.getpostman.com/view/22819233/2sB2qak2mN) | [GitHub →](https://github.com/shohidul-jaman-anik/ASON-Backend-Ai-Agent-Service)      |
+| API Gateway       | [View on Postman →](https://documenter.getpostman.com/view/22819233/2sB2qak2qe) | [GitHub →](https://github.com/shohidul-jaman-anik/ASON-Api-Gateway)          |
